@@ -159,6 +159,34 @@
                 <div class="h-72 rounded-3xl bg-white/60 backdrop-blur-lg shadow-xl flex items-center justify-center text-center p-6 text-2xl font-semibold text-gray-600 hover:scale-105 transition-all duration-300">
                    <img src="C:\MY OWN RANTS\Raghad's birthday\old.jpg" alt="Memory" class="w-full h-full object-cover rounded-3xl"> 
                 </div>
+                {/* Gallery Section */}
+<section id="gallery" className="min-h-screen px-6 py-20 relative z-10">
+  <h2 className="text-5xl font-bold text-center text-purple-600 mb-16">
+    Our Favorite Memories 📸
+  </h2>
+
+  <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    {[
+      { src: 'another.jpg', alt: 'Memory 1' },
+      { src: 'another1.jpg', alt: 'Memory 2' },
+      { src: 'cake.jpg', alt: 'Birthday Cake' },
+      { src: 'farah.jpg', alt: 'With Farah' },
+      { src: 'grad.jpg', alt: 'Graduation' },
+      { src: 'old.jpg', alt: 'Old Times' }
+    ].map((photo, i) => (
+      <div
+        key={i}
+        className="h-72 rounded-3xl bg-white/60 backdrop-blur-lg shadow-xl overflow-hidden hover:scale-105 transition-all duration-300"
+      >
+        <img 
+          src={photo.src} 
+          alt={photo.alt} 
+          className="w-full h-full object-cover"
+        />
+      </div>
+    ))}
+  </div>
+</section>
             </div>
         </section>
 
